@@ -9,10 +9,10 @@ class BlogItem extends Component {
     return (
       <li className="blog-item">
         <div className="text-content">
-          <h1>{title}</h1>
-          <p>{description}</p>
+          <h1 className="blog-tile">{title}</h1>
+          <p className="blog-description">{description}</p>
         </div>
-        <p>{publishedDate}</p>
+        <p className="blog-date">{publishedDate}</p>
       </li>
     )
   }
