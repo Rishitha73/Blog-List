@@ -39,7 +39,7 @@ const blogsList = [
 const Home = () => (
   <div className="home-container">
     <UserInfo />
-    <BlogList />
+    <BlogList blogsList={blogsList} />
   </div>
 )
 
